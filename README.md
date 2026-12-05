@@ -26,6 +26,8 @@ Do not commit `.env` or API keys. Change the model with `ANTHROPIC_MODEL` or `--
 
 ## Architecture
 
+The **enterprise design review** for the companion assessment is in [`docs/enterprise-solution-review.md`](docs/enterprise-solution-review.md). It describes a proposed production architecture, security model, tool strategy, cost/performance targets, and operational controls; it distinguishes those proposals from this runnable learning prototype.
+
 ```mermaid
 flowchart LR
   U[Question] --> A[Python CLI / agent loop]
