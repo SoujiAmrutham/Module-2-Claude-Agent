@@ -1,0 +1,25 @@
+{
+  "answer": "Illustrative only: prompt caching can reduce repeated processing of an unchanged prompt prefix. Compare cached and uncached input token usage and cost across identical requests; the result depends on prefix size, reuse, and cache lifetime.",
+  "key_findings": [
+    "Keep stable instructions and tool definitions before variable question content.",
+    "Measure cache read and cache creation tokens from actual API usage over repeated runs.",
+    "Report token-weighted cache hit rate as read tokens divided by read plus creation tokens."
+  ],
+  "sources": [],
+  "caveats": ["This file is documentation-only; it is not a live API response or a measured benchmark.", "Verify current pricing and prompt-caching rules in Anthropic documentation."],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "turns": 0,
+    "tool_calls": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "cache_hit_rate": 0.0,
+    "tokens_cached": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "extended_thinking": {"enabled": true, "budget_tokens": 5000},
+  "model": "claude-sonnet-4-5-20250929"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Evidence quality checklist",
+    "text": "Prefer primary sources, state publication dates, distinguish correlation from causation, report limitations, and corroborate important findings across independent sources.",
+    "source": "Project reference note"
+  },
+  {
+    "title": "Research synthesis checklist",
+    "text": "Compare methods and populations before combining results. Explain conflicting findings and avoid treating a small or observational study as causal evidence.",
+    "source": "Project reference note"
+  },
+  {
+    "title": "Prompt caching",
+    "text": "Anthropic prompt caching uses cache_control breakpoints. Usage can report cache_read_input_tokens and cache_creation_input_tokens. A cache hit rate can be calculated as read tokens divided by read plus creation tokens.",
+    "source": "Anthropic API concepts; verify current documentation"
+  }
+]
